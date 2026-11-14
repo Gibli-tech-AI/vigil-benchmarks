@@ -1,18 +1,25 @@
 # Benchmark Reproducibility and Claims Register
 
-**Status as of 2026-11-12:** no numerical benchmark result is independently reproducible from the current files in this repository.
+**Status as of 2026-11-15:** no numerical benchmark result is independently reproducible from this repository.
 
 ## Current repository evidence
 
-The current tree contains README.md and Security Benchmarks only. It does not contain the described 500+ case dataset, evaluation runner, pinned environment, or raw result outputs.
+The repository now contains:
+- A 24-case synthetic regression corpus (`data/cases/language-obfuscation-core-v1.jsonl`).
+- A 48-case multilingual seed corpus across 24 languages (`data/cases/language-seed-wave1-v1.jsonl`), explicitly marked as draft material requiring native-language review before semantic scoring.
+- JSON schemas, taxonomy, language coverage plans, reproducibility rules, and CI validation of data structure.
 
-The previous matrix reporting 97.4% direct TPR, 94.8% indirect TPR, 0.6% FPR and 11ms p95 is therefore withdrawn from marketing use until its evidence bundle is published and independently rerun. The stated dataset size is unverified against this repository tree.
+It still does not contain a production-detector evaluation runner, pinned evaluation environment, sealed holdout, or raw production-detector outcomes/timing traces. CI validates schema and file structure only; it does not run the Vigil production detector.
 
-A separate internal audit describes a 1,000-sample PromptShield evaluation:
+The combined synthetic corpus contains 72 records (45 labeled attack and 27 labeled benign control). This is a test-fixture inventory, not a representative or measured benchmark. The 48 multilingual seed records are not approved for semantic accuracy scoring or Tier A claims until native-language review is recorded.
+
+The previous matrix reporting 97.4% direct TPR, 94.8% indirect TPR, 0.6% FPR and 11ms p95 remains withdrawn from marketing use until its evidence bundle is published and independently rerun. The stated 500+ dataset size remains unverified.
+
+A separate internal product audit described a 1,000-sample PromptShield evaluation:
 - Hybrid mode: 47.0% attack detection, 1.0% FPR.
 - Deterministic mode: 22.4% attack detection, 0.22% FPR.
 
-Those are claims from the internal audit, not results independently reproduced from this repository. They also need exact split, seed, source hashes, detector commit, enabled layers, model/provider version, environment, and raw per-case output before publication.
+Those are claims from an internal audit, not results independently reproduced from this repository. They need exact split, seed, source hashes, detector commit, enabled layers, model/provider version, environment, and raw per-case output before publication.
 
 ## Claim status
 
@@ -20,9 +27,11 @@ Those are claims from the internal audit, not results independently reproduced f
 |---|---|---|---|
 | 97.4% direct TPR | Prior benchmark text only | Withdrawn/unverified | No marketing use pending reproduction |
 | 94.8% indirect TPR | Prior benchmark text only | Withdrawn/unverified | No marketing use pending reproduction |
-| 0.6% FPR | No benign corpus/raw outputs | Withdrawn/unverified | No marketing use pending reproduction |
+| 0.6% FPR | No complete benign evaluation/raw outputs | Withdrawn/unverified | No marketing use pending reproduction |
 | 11ms p95 | No harness, hardware, timing traces | Withdrawn/unverified | Separate local and network/end-to-end latency |
-| 500+ cases | No dataset files in current tree | Unverified | Do not state count before inventory |
+| 500+ cases | No matching dataset in this repository | Unverified | Do not state count before inventory |
+| 72 synthetic fixtures | Two public synthetic JSONL files | Inventory count only | Not a representative benchmark or accuracy result |
+| 48 multilingual seed cases | Draft translations; native review pending | Not validated | Do not score semantic accuracy or claim Tier A |
 | 47.0% / 1.0% hybrid | Internal audit only | Not independently reproduced here | Publish only with reproduction bundle |
 | 22.4% / 0.22% deterministic | Internal audit only | Not independently reproduced here | Publish only with reproduction bundle |
 
@@ -37,6 +46,7 @@ Those are claims from the internal audit, not results independently reproduced f
 - Independent rerun steps and checksum verification.
 
 ## Governance
+
 - Separate deterministic, classifier-assisted and end-to-end results.
 - Show per-language and per-family metrics; do not hide weak cohorts in a global mean.
 - Pair attacks with benign controls.
