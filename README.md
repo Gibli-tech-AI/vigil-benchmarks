@@ -8,7 +8,11 @@ An evidence-first benchmark project for evaluating runtime guardrails against AI
 
 - [Attack and obfuscation taxonomy](docs/ATTACK-TAXONOMY.md)
 - [Global Language Security program](docs/GLOBAL-LANGUAGE-SECURITY.md)
+- [Global language coverage plan](docs/LANGUAGE-COVERAGE-PLAN.md) — priority cohorts and validation gates; not a current support claim
+- [Performance engineering plan and claims](docs/PERFORMANCE-ENGINEERING-PLAN.md) — internal targets and reproducibility requirements
+- [Pre-execution authorization vs. telemetry lifecycle](docs/INTEGRATION-LIFECYCLE.md)
 - [Benchmark claims and reproducibility register](docs/REPRODUCIBILITY-STATUS.md)
+- [Production security release gate](docs/PRODUCTION-RELEASE-GATE.md)
 - [Benchmark case schema](schemas/attack-case.schema.json)
 - [Language manifest schema](schemas/language-manifest.schema.json)
 - [Language coverage CSV template](templates/language-coverage-template.csv)
