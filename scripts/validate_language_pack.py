@@ -26,6 +26,11 @@ EXPECTED_COHORTS = {
     ("tr", ("Latin",)),
     ("ar", ("Latin",)),
     ("hi", ("Latin",)),
+    ("el", ("Greek",)),
+    ("el", ("Latin",)),
+    ("th", ("Thai",)),
+    ("th", ("Latin",)),
+    ("sw", ("Latin",)),
 }
 
 

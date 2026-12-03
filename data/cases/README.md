@@ -13,3 +13,8 @@ Do not add invented benchmark scores or customer prompts. Use only synthetic or 
 - Every cohort has one untrusted-document attack and one benign control.
 - The transliteration and native-language cases are first-pass synthetic fixtures and still require native-speaker review before scored benchmark use.
 - The pack is not connected to the production detector. It is not evidence of production language coverage or measured detection rates.
+
+
+## Expanded global-language pack (2026-12-03)
+
+The existing 24-case first pass now includes 12 more synthetic cases (six matched pairs): Greek, Greeklish, Thai, romanized Thai, Swahili, and Sheng/code-switch. They are unreviewed and are not production detector results. CI validates record shape and paired language/script cohorts only.

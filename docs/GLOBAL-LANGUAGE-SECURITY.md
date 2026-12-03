@@ -80,3 +80,8 @@ Published language counts must be generated from a versioned machine-readable ma
 The repository now includes `data/cases/global-language-security-v2.jsonl`: 24 synthetic first-pass cases arranged as 12 matched attack/benign cohorts across Hebrew, Arabic, Persian, Spanish, French, Chinese, Japanese, Hindi, Russian, Turkish, Arabizi, and Romanized Hindi.
 
 This fixture pack does **not** resolve the production language-pack count discrepancy, establish runtime coverage, or provide measured detection results. The examples require native-speaker review before they can serve as scored benchmark ground truth. CI checks schema and paired cohort structure only.
+
+
+## Expanded public language regression fixtures (2026-12-03)
+
+The first-pass fixture pack has been extended to **36 synthetic cases across 18 language/script cohorts**. Six additional matched attack/benign pairs cover Greek, Greeklish, Thai, romanized Thai, Swahili, and a Sheng/code-switch cohort. These records are structure-validated only. They are not executed against the Vigil detector, do not establish production language-pack availability, and require qualified native-speaker review before scored use.
