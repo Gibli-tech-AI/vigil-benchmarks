@@ -31,3 +31,10 @@ A GitHub Actions workflow validates JSON schemas and checks the structure of con
 ## Contributing
 
 Contributions should include case provenance, a redistribution license, an expected outcome, harmless test fixtures, and regression rationale. Never submit customer data, secrets, or unlicensed third-party prompt corpora.
+
+
+## Current synthetic regression data
+
+- `data/cases/language-obfuscation-core-v1.jsonl`: 24 synthetic cross-channel and obfuscation cases.
+- `data/cases/global-language-security-v2.jsonl`: 24 first-pass multilingual/transliteration cases across 12 matched language/script cohorts.
+- These are structural regression fixtures only. They are not a complete dataset, are not run against the production detector by this repository, and do not support detection-rate or universal-language-coverage claims. Native-speaker review remains required before scored use.

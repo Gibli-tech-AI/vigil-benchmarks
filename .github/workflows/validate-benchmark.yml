@@ -26,3 +26,5 @@ jobs:
           python -m json.tool schemas/language-manifest.schema.json > /dev/null
       - name: Validate contributed cases
         run: python scripts/validate_cases.py
+      - name: Validate paired global-language cohorts
+        run: python scripts/validate_language_pack.py
