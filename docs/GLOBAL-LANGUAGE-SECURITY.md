@@ -73,3 +73,10 @@ Published language counts must be generated from a versioned machine-readable ma
 - Unicode UTS #39: https://www.unicode.org/reports/tr39/
 - Zhang et al. (2026), *Does Safety Reasoning Travel?*: https://aclanthology.org/2026.oracle-main.13/
 - JevBench Multilingual: https://leanmcp.github.io/jevbench/multilingual.html
+
+
+## Public regression fixtures added on 2026-12-03
+
+The repository now includes `data/cases/global-language-security-v2.jsonl`: 24 synthetic first-pass cases arranged as 12 matched attack/benign cohorts across Hebrew, Arabic, Persian, Spanish, French, Chinese, Japanese, Hindi, Russian, Turkish, Arabizi, and Romanized Hindi.
+
+This fixture pack does **not** resolve the production language-pack count discrepancy, establish runtime coverage, or provide measured detection results. The examples require native-speaker review before they can serve as scored benchmark ground truth. CI checks schema and paired cohort structure only.
